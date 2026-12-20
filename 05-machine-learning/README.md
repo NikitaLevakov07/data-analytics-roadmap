@@ -1,9 +1,6 @@
-# Дополнительный трек: ML
+# Machine Learning
 
-- Train/test split и утечки данных
-- Линейная и логистическая регрессия
-- Деревья решений
-- Метрики классификации и регрессии
-- Кросс-валидация
-
-Начинать после базового освоения Python и статистики.
+- [ ] [01-fundamentals](01-fundamentals/)
+- [ ] [02-regression](02-regression/)
+- [ ] [03-classification](03-classification/)
+- [ ] [04-validation](04-validation/)

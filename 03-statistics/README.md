@@ -1,10 +1,7 @@
 # Статистика
 
-- Случайные величины и распределения
-- Математическое ожидание, дисперсия, ковариация
-- Выборочные оценки и центральная предельная теорема
-- Доверительные интервалы
-- Проверка гипотез, p-value, ошибки I и II рода
-- Мощность теста и размер выборки
-
-Практика: симуляция выборок и проверка покрытия доверительного интервала.
+- [ ] [01-probability](01-probability/)
+- [ ] [02-distributions](02-distributions/)
+- [ ] [03-descriptive-statistics](03-descriptive-statistics/)
+- [ ] [04-confidence-intervals](04-confidence-intervals/)
+- [ ] [05-hypothesis-testing](05-hypothesis-testing/)

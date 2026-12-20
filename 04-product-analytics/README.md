@@ -1,9 +1,7 @@
 # Продуктовая аналитика
 
-- DAU, WAU, MAU
-- Конверсия и воронки
-- Retention, churn, когорты
-- ARPU, ARPPU, LTV, CAC
-- Дерево метрик и A/B-тестирование
-
-Практика: определить метрики интернет-магазина, построить воронку и предложить гипотезы улучшения.
+- [ ] [01-metrics](01-metrics/)
+- [ ] [02-funnels](02-funnels/)
+- [ ] [03-retention-cohorts](03-retention-cohorts/)
+- [ ] [04-unit-economics](04-unit-economics/)
+- [ ] [05-ab-testing](05-ab-testing/)
