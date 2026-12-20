@@ -122,10 +122,7 @@ print(discount_10(1000))
 print(discount_20(1000))
 
 # 7. Учебный пример: декоратор. Добавить сообщения до и после вычисления.
-from functools import wraps
-
 def logger(func):
-    @wraps(func)
     def wrapper(*args, **kwargs):
         print("Начало вычислений")
         result = func(*args, **kwargs)
