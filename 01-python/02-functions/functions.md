@@ -94,10 +94,7 @@ print(discount(1000))  # 900
 
 ## Декораторы
 ```python
-from functools import wraps
-
 def logger(func):
-    @wraps(func)
     def wrapper(*args, **kwargs):
         print("Начало")
         result = func(*args, **kwargs)
@@ -109,7 +106,7 @@ def logger(func):
 def total(orders):
     return sum(orders)
 ```
-@logger эквивалентно total = logger(total). Обёртка добавляет поведение, передаёт аргументы и сохраняет результат. wraps сохраняет метаданные исходной функции.
+@logger эквивалентно total = logger(total). Обёртка добавляет поведение, передаёт аргументы и сохраняет результат.
 
 ## Практика
 В задачах использованы выручка, средний чек, конверсия, ARPU, ARPPU и сегментация как контекст для тренировки Python. Это знакомство, а не завершённое изучение продуктовых метрик.
