@@ -1,66 +1,89 @@
 import copy
 
-# Задание 1. Определить результат присваивания и поверхностного копирования.
-a = [1, 2, 3]
-b = a
-c = a.copy()
-b.append(4)
-c[0] = 100
-print(a, b, c, a is b, a == c, sep="\n")
+#1
+# orders = [1200, 450, 3200, 800, 1500, 300, 2100]
+# mid_bill = sum(orders) / len(orders)
+# new_orders = [x for x in orders if x > mid_bill]
+# count_new_orders = len(new_orders)
+# percent = (sum(new_orders) * 100) / sum(orders)
+# print(mid_bill)
+# print(new_orders)
+# print(count_new_orders)
+# print(percent)
 
-# Задание 2. Сравнить поверхностное и глубокое копирование вложенных списков.
-a = [[1, 2], [3, 4]]
-b = a.copy()
-c = copy.deepcopy(a)
-b[0].append(5)
-c[1][0] = 100
-print(a, b, c, sep="\n")
+#2
+# monday = {1, 2, 3, 4, 5, 6}
+# tuesday = {3, 4, 5, 7, 8}
+# wednesday = {1, 3, 5, 8, 9}
+# all_three_days = monday & tuesday & wednesday
+# any_one_visit = monday | tuesday | wednesday
+# only_monday = monday - tuesday - wednesday
+# tues_and_wednes = (tuesday | wednesday) - monday
+# print(all_three_days)
+# print(any_one_visit)
+# print(only_monday)
+# print(tues_and_wednes)
 
-# Задание 3. Получить срезы [20, 30, 40], [10, 30, 50, 70],
-# обратный список и [60, 40, 20].
-a = [10, 20, 30, 40, 50, 60, 70]
-print(a[1:4], a[::2], a[::-1], a[5:0:-2], sep="\n")
+#3
+# events = ["view", "click", "view", "purchase", "click", "view", "purchase", "view", "click"]
+# dictionary = {}
+# for event in events:
+#     if event in dictionary:
+#         dictionary[event] += 1
+#     else:
+#         dictionary[event] = 1
+# print(dictionary)
+# all_sum = sum([i for i in dictionary.values()])
+# for key in dictionary.keys():
+#     dictionary[key] *= 100
+#     dictionary[key] /= all_sum
+# print(dictionary)
+# print(max(dictionary.items()))
 
-# Задание 4. Создать список квадратов чётных чисел, множество
-# уникальных элементов и словарь кубов с помощью comprehensions.
-a = [1, 5, 2, 8, 3, 10, 5, 2]
-squares = [x**2 for x in a if x % 2 == 0]
-unique = {x for x in a}
-cubes = {x: x**3 for x in a}
-print(squares, unique, cubes, sep="\n")
+#4 
+# users = [
+#     {"id": 101, "purchases": [500, 700]},
+#     {"id": 102, "purchases": [1000]},
+#     {"id": 103, "purchases": [300, 400]}
+# ]
 
-# Задание 5. Найти пользователей, активных в оба дня, только во вторник,
-# хотя бы в один день и ровно в один день.
-monday = {101, 102, 103, 104, 105}
-tuesday = {103, 104, 105, 106, 107}
-print(monday & tuesday)
-print(tuesday - monday)
-print(monday | tuesday)
-print(monday ^ tuesday)
+# new_users = copy.deepcopy(users)
+# new_users.append({"id": 101, "purchases": [2000]})
+# users_dict = {}
+# for user in new_users:
+#     if user["id"] in users_dict:
+#         users_dict[user["id"]] += sum(user["purchases"])
+#     else:
+#         users_dict[user["id"]] = sum(user["purchases"])
+# print(users_dict)
 
-# Задание 6. Подсчитать продажи каждого товара и найти лидера.
-products = ["phone", "laptop", "phone", "tablet", "laptop", "phone"]
-counts = {}
-for product in products:
-    counts[product] = counts.get(product, 0) + 1
-print(counts)
-print(max(counts, key=counts.get))
+#5
+# sales = [
+#     {"product": "phone", "price": 30000, "quantity": 2},
+#     {"product": "laptop", "price": 70000, "quantity": 1},
+#     {"product": "phone", "price": 30000, "quantity": 3},
+#     {"product": "tablet", "price": 20000, "quantity": 4},
+#     {"product": "laptop", "price": 70000, "quantity": 2}
+# ]
 
-# Задание 7. Найти выручку, средний чек, число уникальных покупателей,
-# суммарные покупки каждого пользователя и покупателя с максимальной суммой.
-orders = [
-    {"user": 101, "amount": 1500},
-    {"user": 102, "amount": 800},
-    {"user": 101, "amount": 2000},
-    {"user": 103, "amount": 500},
-    {"user": 102, "amount": 1200},
-]
-revenue = sum(order["amount"] for order in orders)
-average = revenue / len(orders)
-unique_users = {order["user"] for order in orders}
-user_totals = {}
-for order in orders:
-    user = order["user"]
-    user_totals[user] = user_totals.get(user, 0) + order["amount"]
-best_user = max(user_totals, key=user_totals.get)
-print(revenue, average, len(unique_users), user_totals, best_user, sep="\n")
+# all_revenue = sum([sale["price"] * sale["quantity"] for sale in sales])
+# all_items_sales = sum([sale["quantity"] for sale in sales])
+
+# sales_dict = {}
+# for sale in sales:
+#     if sale["product"] in sales_dict:
+#         sales_dict[sale["product"]] += sale["price"] * sale["quantity"]
+#     else:
+#         sales_dict[sale["product"]] = sale["price"] * sale["quantity"]
+# print(sales_dict)
+
+# items_dict = {}
+# for sale in sales:
+#     if sale["product"] in items_dict:
+#         items_dict[sale["product"]] += sale["quantity"]
+#     else:
+#         items_dict[sale["product"]] = sale["quantity"]
+# print(items_dict)
+
+# print((max(sales_dict.values())))
+# print(max(items_dict.values()))
