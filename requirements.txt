@@ -1,0 +1,9 @@
+# Библиотеки для практики; устанавливать по мере прохождения.
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+jupyter
+pytest

@@ -1,14 +1,16 @@
 # Python
 
-- [ ] [01-fundamentals](01-fundamentals/)
-- [ ] [02-oop](02-oop/)
-- [ ] [03-numpy](03-numpy/)
-- [ ] [04-pandas](04-pandas/)
-- [ ] [05-visualization](05-visualization/)
-- [ ] [06-files-csv-json](06-files-csv-json/)
-- [ ] [07-api-http](07-api-http/)
-- [ ] [08-data-cleaning](08-data-cleaning/)
-- [ ] [09-eda](09-eda/)
-- [ ] [10-dates-time-series](10-dates-time-series/)
-- [ ] [11-testing-debugging](11-testing-debugging/)
-- [ ] [12-git-environments](12-git-environments/)
+[← Дорожная карта](../README.md)
+
+Повторяем выборочно: сначала диагностика, затем только пробелы.
+
+## Темы
+
+- [ ] [01. Основы и коллекции](01-basics-and-collections/) — Типы, изменяемость, is и ==, условия, циклы, list, tuple, dict, set, срезы, comprehensions, копирование и сортировка.
+- [ ] [02. Функции](02-functions/) — Аргументы, *args, **kwargs, LEGB, lambda, рекурсия, замыкания и декораторы.
+- [ ] [03. ООП](03-oop/) — Классы, наследование, композиция, магические методы, property, dataclass.
+- [ ] [04. Файлы и исключения](04-files-and-exceptions/) — with, pathlib, CSV, JSON, try/except, raise, datetime; дополнительно HTTP и API.
+- [ ] [05. Итераторы и генераторы](05-iterators-and-generators/) — iter, next, yield, enumerate, zip, map, filter, collections, itertools.
+- [ ] [06. Организация проектов](06-project-structure/) — Модули, pip, venv, Git, requirements, типизация, PEP 8, отладка, pytest.
+
+Отметки ставятся после проверки знаний и практики.
