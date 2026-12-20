@@ -1,27 +1,48 @@
 # Data Analytics Roadmap
 
-Цель — подготовка к стажировке продуктового аналитика и создание базы для ML.
+**Python → SQL → Product Analytics → Machine Learning**
 
-## Программа
+[Прогресс](#прогресс) · [Структура](#структура) · [Ресурсы](#ресурсы)
 
-- [ ] SQL: PostgreSQL, JOIN, GROUP BY, CTE, оконные функции
-- [ ] Python: NumPy, pandas, очистка и анализ данных
-- [ ] Визуализация: Matplotlib, Seaborn, BI
-- [ ] Статистика: распределения, доверительные интервалы, проверка гипотез
-- [ ] Продуктовая аналитика: метрики, воронки, retention, когортный анализ
-- [ ] A/B-тестирование: дизайн, размер выборки, интерпретация
-- [ ] ML: регрессия, классификация, валидация (дополнительный трек)
+## Цель
 
-## Формат обучения
+Подготовка к стажировке продуктового аналитика с дополнительным треком ML. Теория, самостоятельные задачи и воспроизводимые проекты.
 
-Теория → разобранный пример → самостоятельная практика → проверка → мини-проект.
+## Прогресс
 
-## Материалы
+| Этап | Темы | Статус |
+|---|---|---|
+| 1. Python | Основы, NumPy, pandas, визуализация | В работе |
+| 2. SQL | PostgreSQL, JOIN, CTE, оконные функции | В плане |
+| 3. Статистика | Распределения, оценки, гипотезы | В плане |
+| 4. Продуктовая аналитика | Метрики, воронки, когорты, A/B-тесты, BI | В плане |
+| 5. ML | scikit-learn, регрессия, классификация, валидация | Дополнительный трек |
 
-- [PostgreSQL Tutorial](https://www.postgresql.org/docs/current/tutorial.html)
-- [NumPy Learn](https://numpy.org/learn/)
-- [pandas Tutorials](https://pandas.pydata.org/docs/getting_started/intro_tutorials/)
+## Структура
+
+- [Python](02-python/) — первый этап
+- [SQL](01-sql/) — второй этап
+- [Статистика](03-statistics/)
+- [Продуктовая аналитика](04-product-analytics/)
+- [Machine Learning](05-machine-learning/)
+
+Номера существующих каталогов пока сохранены, порядок обучения указан в таблице. Конспекты и решения будут добавляться по мере прохождения.
+
+## Ресурсы
+
+- [NumPy](https://numpy.org/learn/)
+- [pandas](https://pandas.pydata.org/docs/getting_started/intro_tutorials/)
+- [PostgreSQL](https://www.postgresql.org/docs/current/tutorial.html)
 - [OpenIntro Statistics](https://www.openintro.org/book/os/)
-- [scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)
+- [scikit-learn](https://scikit-learn.org/stable/user_guide.html)
+
+## Чек-лист
+
+- [ ] Python и библиотеки анализа данных
+- [ ] SQL
+- [ ] Прикладная статистика
+- [ ] Продуктовые метрики и эксперименты
+- [ ] Проекты и подготовка к собеседованиям
+- [ ] Дополнительный трек ML
 
 [Портфолио проектов](https://github.com/NikitaLevakov07/data-analytics-projects)
