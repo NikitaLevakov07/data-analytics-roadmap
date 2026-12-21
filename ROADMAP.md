@@ -8,9 +8,9 @@ Python и NumPy проходим ускоренно с диагностикой 
 
 ## [01-python — Python](01-python/)
 
-- [ ] [Основы и коллекции](01-python/01-basics-and-collections/) — Типы, изменяемость, is и ==, условия, циклы, list, tuple, dict, set, срезы, comprehensions, копирование и сортировка.
-- [ ] [Функции](01-python/02-functions/) — Аргументы, *args, **kwargs, LEGB, lambda, рекурсия, замыкания и декораторы.
-- [ ] [ООП](01-python/03-oop/) — Классы, наследование, композиция, магические методы, property, dataclass.
+- [x] [Основы и коллекции](01-python/01-basics-and-collections/) — Типы, изменяемость, is и ==, условия, циклы, list, tuple, dict, set, срезы, comprehensions, копирование и сортировка.
+- [x] [Функции](01-python/02-functions/) — Аргументы, *args, **kwargs, LEGB, lambda, рекурсия, замыкания и декораторы.
+- [x] [ООП](01-python/03-oop/) — Классы, наследование, композиция, магические методы, property, dataclass.
 - [ ] [Файлы и исключения](01-python/04-files-and-exceptions/) — with, pathlib, CSV, JSON, try/except, raise, datetime; дополнительно HTTP и API.
 - [ ] [Итераторы и генераторы](01-python/05-iterators-and-generators/) — iter, next, yield, enumerate, zip, map, filter, collections, itertools.
 - [ ] [Организация проектов](01-python/06-project-structure/) — Модули, pip, venv, Git, requirements, типизация, PEP 8, отладка, pytest.
