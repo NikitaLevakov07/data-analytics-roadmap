@@ -2,10 +2,10 @@
 
 [← Итераторы и генераторы](../README.md)
 
-## Что изучаем
+## Изученные темы
 
 - Counter, defaultdict, deque.
-- chain, islice, groupby, accumulate, product, combinations.
+- chain, islice, groupby, accumulate, product, permutations, combinations, combinations_with_replacement, zip_longest.
 - работа с последовательностями без лишних промежуточных коллекций.
 
 ## Материалы
@@ -13,4 +13,4 @@
 - [Теория](theory.md)
 - [Практика](solutions.py)
 
-Статус: предстоит изучить.
+Статус: изучено, выполнены восемь практических задач.
