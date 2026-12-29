@@ -17,8 +17,8 @@ Python и NumPy проходим ускоренно с диагностикой 
 
 ## [02-numpy — NumPy](02-numpy/)
 
-- [ ] [Массивы и типы](02-numpy/01-arrays-and-dtypes/) — array, dtype, astype, size, itemsize, nbytes, arange, linspace, zeros, ones, full, eye, diag.
-- [ ] [Формы и оси](02-numpy/02-shape-and-dimensions/) — shape, ndim, reshape, resize, transpose, expand_dims, squeeze, newaxis, ravel, flatten.
+- [x] [Массивы и типы](02-numpy/01-arrays-and-dtypes/) — array, dtype, astype, size, itemsize, nbytes, arange, linspace, zeros, ones, full, eye, diag.
+- [x] [Формы и оси](02-numpy/02-shape-and-dimensions/) — shape, ndim, reshape, resize, transpose, expand_dims, squeeze, newaxis, ravel, flatten.
 - [ ] [Индексация и маски](02-numpy/03-indexing-and-masks/) — Срезы, fancy indexing, булева индексация, сравнения, any/all, NaN и inf, логические функции, итерация.
 - [ ] [Представления и копии](02-numpy/04-view-and-copy/) — view, copy, shares_memory, общая память, операции на месте.
 - [ ] [Объединение и разделение](02-numpy/05-joining-and-splitting/) — concatenate, stack, hstack, vstack, column_stack, split, array_split, append, delete.
