@@ -2,14 +2,13 @@
 
 [← Все темы](../README.md)
 
-## Теория
+## Что изучаем
 
 shape, ndim, reshape, resize, transpose, expand_dims, squeeze, newaxis, ravel, flatten.
 
-Конспект будет дополнен по мере изучения.
+## Материалы
 
-## Практика
-
+- [Теория](theory.md)
 - [Задания и решения](practice.md)
 
 ## Проверка
