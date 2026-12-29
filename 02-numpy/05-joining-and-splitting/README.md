@@ -2,14 +2,15 @@
 
 [← Все темы](../README.md)
 
-## Что изучаем
+## Теория
 
 concatenate, stack, hstack, vstack, column_stack, split, array_split, append, delete.
 
-## Материалы
+Конспект будет дополнен по мере изучения.
 
-- [Теория](theory/)
-- [Практика](practice/)
+## Практика
+
+- [Задания и решения](practice.md)
 
 ## Проверка
 

@@ -9,6 +9,6 @@
 - [x] [03. Встроенные инструменты итерирования](03-iteration-tools/) — enumerate(), zip(), map(), filter(), reversed(), any(), all(); распаковка и совместный обход коллекций.
 - [x] [04. collections и itertools](04-collections-and-itertools/) — Counter, defaultdict, deque; chain, islice, groupby, accumulate, product, permutations, combinations, combinations_with_replacement, zip_longest; работа с последовательностями без лишних промежуточных коллекций.
 
-В каждом топике: README с планом, `theory.md` с конспектом и `solutions.py` с проверенными решениями практических задач.
+В каждом обычном топике: `README.md` с конспектом и файл практики с проверенными решениями. Многофайловые задания хранятся в отдельных папках.
 
 Статус: все топики завершены. Следующий раздел — организация проектов.
