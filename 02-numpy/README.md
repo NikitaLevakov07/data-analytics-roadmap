@@ -12,7 +12,7 @@
 - [x] [04. Представления и копии](04-view-and-copy/) — view, copy, shares_memory, общая память, операции на месте.
 - [x] [05. Объединение и разделение](05-joining-and-splitting/) — concatenate, stack, hstack, vstack, column_stack, split, array_split, append, delete.
 - [x] [06. Агрегации](06-aggregation/) — axis, sum, mean, median, std, var, min/max, argmin/argmax, кумулятивные операции.
-- [ ] [07. Матричные операции](07-matrix-operations/) — Поэлементные операции, dot, matmul, @, транспонирование, базовый линал.
+- [x] [07. Матричные операции](07-matrix-operations/) — Поэлементные операции, dot, matmul, @, транспонирование, базовый линал.
 - [ ] [08. Транслирование](08-broadcasting/) — Согласование форм, векторизация, правила dtype и in-place, unique и операции над множествами.
 - [ ] [09. Итоговая практика](09-final-practice/) — Комплексное задание, итоговый тест и прикладной анализ данных.
 
