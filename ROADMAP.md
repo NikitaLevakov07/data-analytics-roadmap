@@ -24,7 +24,7 @@ Python и NumPy проходим ускоренно с диагностикой 
 - [x] [Объединение и разделение](02-numpy/05-joining-and-splitting/) — concatenate, stack, hstack, vstack, column_stack, split, array_split, append, delete.
 - [x] [Агрегации](02-numpy/06-aggregation/) — axis, sum, mean, median, std, var, min/max, argmin/argmax, кумулятивные операции.
 - [x] [Матричные операции](02-numpy/07-matrix-operations/) — Поэлементные операции, dot, matmul, @, транспонирование, базовый линал.
-- [ ] [Транслирование](02-numpy/08-broadcasting/) — Согласование форм, векторизация, правила dtype и in-place, unique и операции над множествами.
+- [x] [Транслирование](02-numpy/08-broadcasting/) — Согласование форм, векторизация, правила dtype и in-place, unique и операции над множествами.
 - [ ] [Итоговая практика](02-numpy/09-final-practice/) — Комплексное задание, итоговый тест и прикладной анализ данных.
 
 ## [03-pandas — Pandas](03-pandas/)
