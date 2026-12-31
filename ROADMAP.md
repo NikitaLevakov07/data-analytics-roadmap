@@ -22,7 +22,7 @@ Python и NumPy проходим ускоренно с диагностикой 
 - [x] [Индексация и маски](02-numpy/03-indexing-and-masks/) — Срезы, fancy indexing, булева индексация, сравнения, any/all, NaN и inf, логические функции, итерация.
 - [x] [Представления и копии](02-numpy/04-view-and-copy/) — view, copy, shares_memory, общая память, операции на месте.
 - [x] [Объединение и разделение](02-numpy/05-joining-and-splitting/) — concatenate, stack, hstack, vstack, column_stack, split, array_split, append, delete.
-- [ ] [Агрегации](02-numpy/06-aggregation/) — axis, sum, mean, median, std, var, min/max, argmin/argmax, кумулятивные операции.
+- [x] [Агрегации](02-numpy/06-aggregation/) — axis, sum, mean, median, std, var, min/max, argmin/argmax, кумулятивные операции.
 - [ ] [Матричные операции](02-numpy/07-matrix-operations/) — Поэлементные операции, dot, matmul, @, транспонирование, базовый линал.
 - [ ] [Транслирование](02-numpy/08-broadcasting/) — Согласование форм, векторизация, правила dtype и in-place, unique и операции над множествами.
 - [ ] [Итоговая практика](02-numpy/09-final-practice/) — Комплексное задание, итоговый тест и прикладной анализ данных.
